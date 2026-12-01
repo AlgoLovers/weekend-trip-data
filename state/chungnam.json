@@ -354,6 +354,33 @@
 "tel": "042-550-5310~2",
 "title": "지상군페스티벌"
 },
+"2531702": {
+"addr1": "충청남도 공주시 금벽로 368 (신관동)",
+"areacode": "",
+"cpyrhtDivCd": "Type3",
+"detail": {
+"eventPlace": "공주금강신관공원 및 미르섬",
+"feeRaw": "무료",
+"fetchedAt": "2026-12-01",
+"homepage": "https://www.gongjugunbam.com/",
+"overview": "공주시의 대표 특산품인 공주알밤을 활용한 중부권 대표 겨울축제 ‘겨울공주 군밤축제’가 ‘불타는 밤, 달콤한 공주’를 주제로 2027년 1월 20일(수)부터 24일(일)까지 5일간 금강신관공원 및 미르섬에서 개최된다.",
+"phone": "041-840-8401",
+"playTime": "11:00~20:00"
+},
+"editions": {
+"2027": {
+"end": "2027-01-24",
+"start": "2027-01-20"
+}
+},
+"firstimage": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image2_1.jpg",
+"mapx": "127.1275388557",
+"mapy": "36.4702455198",
+"modifiedtime": "20261130141208",
+"sigungucode": "",
+"tel": "041-840-8401",
+"title": "겨울공주 군밤축제"
+},
 "2558866": {
 "addr1": "충청남도 예산군 예산읍 예산시장길 2",
 "areacode": "",
