@@ -846,28 +846,32 @@
 },
 "3067459": {
 "addr1": "충청남도 보령시 고잠2길 55 (신흑동)",
-"areacode": "34",
+"areacode": "",
 "cpyrhtDivCd": "Type3",
 "detail": {
 "eventPlace": "보령머드테마파크, 머드광장",
-"feeRaw": "무료 (일부 유료)",
-"fetchedAt": "2026-10-14",
-"homepage": "https://www.mudfestival.or.kr/festival/event/list?level=2&menuNo=10",
-"overview": "바다, 빛 그리고 사랑이라는 주제로 대천겨울바다의 밤하늘을 아름답게 수놓을 빛 조명과, 연인과 가족들을 위한 다양한 체험 프로그램을 운영중이다.",
+"feeRaw": "입장료 무료(일부 프로그램 유료)",
+"fetchedAt": "2026-12-03",
+"homepage": "http://mudfestival.or.kr",
+"overview": "‘사랑, 빛 그리고 바다’를 주제로 펼쳐지는 대천겨울바다사랑축제는 겨울밤의 대천바다를 아름다운 빛으로 물들이고, 연인과 가족이 함께 즐길 수 있는 다채로운 체험과 공연 프로그램을 선보이는 보령의 대표 겨울축제이다. 야간경관조명 점등식을 시작으로 대천해수욕장 앞 머드광장 일원에서는 겨울밤의 낭만을 더하는 야간경관조명이 펼쳐지며, 크리스마스 소품 만들기, 족욕체험, 먹거리 등 다양한 체험과 즐길 거리를 제공한다.",
 "phone": "041-930-0891",
-"playTime": "13:00~21:00"
+"playTime": "13:00~20:00 (일 10:00~15:00)"
 },
 "editions": {
 "2025": {
 "end": "2025-12-28",
 "start": "2025-12-24"
+},
+"2026": {
+"end": "2026-12-27",
+"start": "2026-12-24"
 }
 },
-"firstimage": "http://tong.visitkorea.or.kr/cms/resource/44/3583844_image2_1.jpg",
-"mapx": "126.5134277011",
-"mapy": "36.3150378323",
-"modifiedtime": "20251215140406",
-"sigungucode": "5",
+"firstimage": "https://tong.visitkorea.or.kr/cms/resource/66/4184066_image2_1.jpg",
+"mapx": "126.5134166434",
+"mapy": "36.3149930238",
+"modifiedtime": "20261202162319",
+"sigungucode": "",
 "tel": "041-930-0891",
 "title": "대천겨울바다사랑축제"
 },
