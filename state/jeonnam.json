@@ -1118,15 +1118,6 @@
 "addr1": "전남광주통합특별시 동구 중앙로160번길 16-7 (불로동)",
 "areacode": "",
 "cpyrhtDivCd": "Type3",
-"detail": {
-"eventPlace": null,
-"feeRaw": "티켓 5,000원(장애인 좌석 예약 별도 문의)",
-"fetchedAt": "2026-11-11",
-"homepage": "http://www.wffig.com/",
-"overview": "매년 광주에서 열리는 이 축제는 영화 상영뿐만 아니라 워크숍, 세미나, 패널 토크 등도 진행되어, 영화에 대한 심도 깊은 논의와 함께 여성 영화인의 창작 환경을 향상시키는 데 기여한다. 광주여성영화제는 여성 영화인의 네트워크를 활성화시키고, 성평등과 사회적 메시지를 전파하는 중요한 문화 행사로 자리 잡았다.",
-"phone": "062-515-6560",
-"playTime": null
-},
 "editions": {
 "2025": {
 "end": "2025-11-10",
@@ -1136,7 +1127,7 @@
 "firstimage": "https://tong.visitkorea.or.kr/cms/resource/26/3460726_image2_1.jpg",
 "mapx": "126.9146502114",
 "mapy": "35.1468211133",
-"modifiedtime": "20261111084803",
+"modifiedtime": "20261218150640",
 "sigungucode": "",
 "tel": "062-515-6560",
 "title": "광주여성영화제"
@@ -1958,6 +1949,24 @@
 "sigungucode": "",
 "tel": "061-320-2247",
 "title": "대한민국 국향대전"
+},
+"661446": {
+"addr1": "전남광주통합특별시 여수시 돌산읍 향일암로 60",
+"areacode": "",
+"cpyrhtDivCd": "Type3",
+"editions": {
+"2026": {
+"end": "2027-01-01",
+"start": "2026-12-31"
+}
+},
+"firstimage": "https://tong.visitkorea.or.kr/cms/resource/34/4278334_image2_1.jpg",
+"mapx": "127.8029798352",
+"mapy": "34.5938008331",
+"modifiedtime": "20261218111850",
+"sigungucode": "",
+"tel": "061-659-4743",
+"title": "여수향일암일출제"
 },
 "692682": {
 "addr1": "전남광주통합특별시 동구 금남로3가",

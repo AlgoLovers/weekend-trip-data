@@ -439,15 +439,6 @@
 "addr1": "경기도 수원시 권선구 서둔로 166 (서둔동)",
 "areacode": "",
 "cpyrhtDivCd": "Type3",
-"detail": {
-"eventPlace": "경기아트센터 소극장 / 경기아트센터 컨벤션홀 / 경기문화재단 예술인의집(다목적홀)",
-"feeRaw": "- 20,000원- 얼리버드 할인가 14,000원",
-"fetchedAt": "2026-11-11",
-"homepage": "https://blog.naver.com/ggipuppet",
-"overview": "올해로 스물네 살이 된 경기인형극제가 수원에서 7월 16일부터 22일까지 7일간 개최된다. 국내 전문 극단뿐만 아니라 해외 전문 극단 초청으로 개최된다. 극단 영의 , 극단 문(門) , 극단 목동 , 극단 Dazuma(체코) 등 다양한 장르의 공연과 모두가 즐길 수 있는 행사이다.",
-"phone": "070-4681-0675",
-"playTime": "10:30~17:00"
-},
 "editions": {
 "2026": {
 "end": "2026-07-22",
@@ -457,7 +448,7 @@
 "firstimage": "https://tong.visitkorea.or.kr/cms/resource/47/4076547_image2_1.jpg",
 "mapx": "126.9811749103",
 "mapy": "37.2665289945",
-"modifiedtime": "20261111084802",
+"modifiedtime": "20261218165820",
 "sigungucode": "",
 "tel": "070-4681-0675",
 "title": "2026 경기인형극제 in 수원"
@@ -1832,28 +1823,23 @@
 "addr1": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
 "areacode": "",
 "cpyrhtDivCd": "Type3",
-"detail": {
-"eventPlace": "일산 킨텍스 제1전시장",
-"feeRaw": "- 사전예매가 7,000원- 현장구매가 10,000원",
-"fetchedAt": "2026-12-01",
-"homepage": "https://comicw.co.kr/",
-"overview": "대한민국 대표 동인 행사 코믹월드는 아마추어 만화가들이 직접 창작한 만화창작품을 전시 및 판매하는 이벤트이다. 개인 또는 동아리가 직접 만든 창작품(회지·팬시·일러스트 등)을 전시하거나 판매할 수 있다. 관람객분들은 코믹월드에서 자유롭게 아마추어 만화가들의 작품과 소통할 수 있다. 자신의 창작품을 소개하고 교류할 수 있는 장을 만들며, 나아가 만화를 사랑하는 사람들 간의 커뮤니케이션을 공유할 수 있는 창작 이벤트들로 구성된 행사이다.",
-"phone": "02-6010-9536",
-"playTime": "11:00~17:30"
-},
 "editions": {
 "2026": {
 "end": "2026-12-13",
 "start": "2026-12-12"
+},
+"2027": {
+"end": "2027-01-10",
+"start": "2027-01-09"
 }
 },
-"firstimage": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
+"firstimage": "https://tong.visitkorea.or.kr/cms/resource/56/4279056_image2_1.jpg",
 "mapx": "126.7458028497",
 "mapy": "37.6689334781",
-"modifiedtime": "20261130145231",
+"modifiedtime": "20261218153347",
 "sigungucode": "",
 "tel": "02-6010-9536",
-"title": "코믹월드 WINTER 2026"
+"title": "코믹월드 341 일산"
 },
 "3355698": {
 "addr1": "경기도 가평군 가평읍 대곡리 174-3",
